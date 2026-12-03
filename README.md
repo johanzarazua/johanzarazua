@@ -1,42 +1,117 @@
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2500&pause=1500&color=CEA0F3&background=000000&center=true&vCenter=true&random=false&width=435&lines=I'm+johanzarazua;I'm+a+software+engineer;backend+developer;Java+developer" alt="Typing SVG" /></a>
+<h1>Johan Zarazúa</h1>
+
+<p>
+  <strong>Backend engineer with 4 years in banking — building toward software architecture, learning in public.</strong>
 </p>
 
-<div align="center">
-
-Hello. <img width="30px" src="https://media.tenor.com/images/3b388fe03da271d2674faf85eb7c3fcd/tenor.gif" />
-
-I'm a  backend developer specialized in java passionate about creating clean and secure code. I like to understand the logic behind processes to be able to design and create applications or digital services that help facilitate tasks.
-
-# 🌐Contact
-<!---
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@CodeWhiteWeb)[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/CodeWhiteWeb) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/code_white_web) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/c/CodeWhiteWeb) 
---->
-[![Gmail](https://img.shields.io/badge/Gmail-12100E?logo=gmail&logoColor=white)](mailto:johanzarazua@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-%234b45f7.svg?logo=facebook&logoColor=white)](https://www.facebook.com/people/ZarSoft/100070710405578/?mibextid=LQQJ4d)
-[![Instragam](https://img.shields.io/badge/Instagram-%23FF4500.svg?logo=instagram&logoColor=white)](https://www.instagram.com/zar.soft/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%234b45f7.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johanzarazua?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-
-# 💻 Tech Stack 
-<!---
-<p align="center">
-	<img title="Java" alt="Java" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/hadoop.svg" width="70" height="40" />
-	<img title="Spark" alt="Spark" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/apache_spark.svg" width="80" height="40" />
-	<img title="Scala" alt="Scala" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/scala.svg" width="40" height="40" />
-	<img title="Python" alt="Python" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/python.svg" width="40" height="40" />
-	<img title="MySQL" alt="MySQL" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/mysql.svg" width="40" height="40" />
-	<img title="Bitbucket" alt="Bitbucket" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/bitbucket.svg" height="40" />
-	<img title="Git" alt="Git" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/git.svg" width="70" height="40" />
-	<img title="Bamboo" alt="Bamboo" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/bamboo.svg" width="40" height="40" />	
-	<img title="AWS" alt="AWS" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/aws.svg" width="60" height="40" />
-	<img title="Kafka" alt="Kafka" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/kafka.svg" width="105" height="40" />
-	<img title="linux" alt="linux" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/linux-tux.svg" width="40" />
+<p>
+  <sub>
+    I design and build backend services in Java and Spring Boot. Most of my work is
+    internal to a financial institution, so this profile shows the engineering through
+    case studies and write-ups rather than source code.
+  </sub>
 </p>
---->
 
-<!---
-johanzarazua/johanzarazua is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+```yaml
+service: johan.zarazua
+role: backend-engineer
+status: operational · building
+experience: 4y · banking backend (internal systems)
+track: backend  ──▶  software-architecture
+location: Mexico City, MX (CDMX)
+focus: scalability · resilience · security · maintainability
+mindset: deliberate trade-offs over tool collecting
+```
 
-</div>
+---
+
+<!-- ### ▸ Current deployment -->
+
+<!-- What you are actually doing right now. Keep ONE line. Refresh it every few weeks. -->
+
+<!-- `2026-Q4` — Turning 4 years of production backend work into public write-ups:
+architecture notes, decision records, and generic pattern demos in **code-notes**. -->
+
+---
+
+### ▸ Stack
+
+**Working with** · <sub>production experience, internal banking systems</sub>
+
+`Core`
+![Java](https://img.shields.io/badge/Java-2D3748?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2D3748?style=flat-square&logo=springboot&logoColor=white)
+![C#](https://img.shields.io/badge/C%23_.NET-2D3748?style=flat-square&logo=dotnet&logoColor=white)
+![ColdFusion](https://img.shields.io/badge/ColdFusion-2D3748?style=flat-square&logo=adobe&logoColor=white)
+
+`Integration & security`
+![Kong](https://img.shields.io/badge/Kong_Gateway-2D3748?style=flat-square&logo=kong&logoColor=white)
+![WSO2](https://img.shields.io/badge/WSO2-2D3748?style=flat-square&logo=wso2&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-2D3748?style=flat-square&logo=keycloak&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-2D3748?style=flat-square&logo=apachekafka&logoColor=white)
+
+`Infra & cloud`
+![Docker Swarm](https://img.shields.io/badge/Docker_Swarm-2D3748?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-2D3748?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+`Data & caching`
+![Oracle](https://img.shields.io/badge/Oracle-2D3748?style=flat-square&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2D3748?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-2D3748?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-2D3748?style=flat-square&logo=mysql&logoColor=white)
+![Sybase](https://img.shields.io/badge/Sybase-2D3748?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-2D3748?style=flat-square&logo=redis&logoColor=white)
+
+**Learning & exploring**
+
+<!-- ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-4A5568?style=flat-square)
+![DDD](https://img.shields.io/badge/Domain--Driven_Design-4A5568?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-4A5568?style=flat-square&logo=kubernetes&logoColor=white)
+![Observability](https://img.shields.io/badge/Observability-4A5568?style=flat-square) -->
+
+---
+
+### ▸ Selected work
+
+<!--
+  Your repos can't be your employer's code. So "work" here = artifacts you CAN publish:
+    1. Case studies  — problem, architecture (C4), decisions (ADRs), results. NO source.
+    2. Pattern demos — a pattern you used, rebuilt generically and publicly. 100% yours.
+  Create these in code-notes (or a dedicated repo) and link them as they appear.
+  One well-documented case study beats ten empty repos.
+-->
+
+- **[code-notes](https://github.com/johanzarazua/code-notes)** — my public knowledge base:
+  backend patterns, system-design trade-offs, and notes from real production work
+  (generalized, no proprietary detail). _The source for my upcoming articles & site._
+
+- **Case study — _coming soon_** — a production backend challenge told safely:
+  context, architecture diagram, the decisions and trade-offs, the outcome. No source code.
+
+- **Pattern demo — _coming soon_** — a pattern from my banking work (e.g. API gateway
+  auth with Keycloak/Kong, event streaming with Kafka, rolling deploys on Docker Swarm),
+  rebuilt as a clean public example.
+
+---
+
+<!-- ### ▸ Architecture track -->
+
+<!-- Dated milestones. Fill dates as you ship. Promote "learning" items to results. -->
+
+<!--
+- `2026-__` First write-up published in code-notes
+- `2026-__` First Architecture Decision Record (ADR) with a C4 diagram
+- `next` First generic pattern demo repo, drawn from production experience -->
+
+---
+
+### ▸ Contact
+
+**Personal site — coming soon.** Until then, read along in
+**[code-notes](https://github.com/johanzarazua/code-notes)**.
+
+<p>
+  <a href="https://www.linkedin.com/in/johanzarazua">
+    <img src="https://img.shields.io/badge/LinkedIn-2D3748?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
